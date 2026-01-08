@@ -37,7 +37,7 @@ Before getting into the main topic :
 
                  Neuron → NN → DL → ML (category) → AI (goal/system)
 
-         ** 8/01/2026**
+** 8/01/2026**
                Tokens and Transformations :
                    A token is a small, manageable unit of text that a machine can convert into numbers and process efficiently. 
                       and every LLM has different tokenized number rather then same also not exact number but example number than later processed and                   
@@ -53,10 +53,18 @@ Before getting into the main topic :
 
                     > The human-readable text is just the surface result.
                     > The real intelligence lives inside the transformations.
-
-
-
-
+       **Token limit:**
+              Every LLM has a fixed “max token limit”
+                     This is called the context window size.
+                             If a model has 32k tokens:
+                                   Prompt (input) = 20k tokens
+                                   Answer (output) = 12k tokens
+                                         > Works
+                              But:
+                                   Prompt = 30k
+                                   Output = 5k
+                                  Fails (exceeds limit)
+                            
 
 
 
