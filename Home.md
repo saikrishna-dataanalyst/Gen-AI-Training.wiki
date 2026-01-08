@@ -38,14 +38,18 @@ Before getting into the main topic :
                  Neuron → NN → DL → ML (category) → AI (goal/system)
 
 ** 8/01/2026**
-               Tokens and Transformations :
+               **Tokens and Transformations :**
+
                    A token is a small, manageable unit of text that a machine can convert into numbers and process efficiently. 
                       and every LLM has different tokenized number rather then same also not exact number but example number than later processed and                   
                       get a result(prediction)..
+
                    While Tranformation -- Changing something from one form into another so it becomes more useful.                                        
               For instance: if we give a sentence to a model, -- " this is an apple "
+
                             model can understand numbers only , so that sentence will be chunks down to small texts and then transforms to a meaningful                        
                             data by model using Transformations..
+
 
         **Transformations do TWO things at the same time:**
                  They help generate human-like language
@@ -53,6 +57,7 @@ Before getting into the main topic :
 
                     > The human-readable text is just the surface result.
                     > The real intelligence lives inside the transformations.
+
        **Token limit:**
               Every LLM has a fixed “max token limit”
                      This is called the context window size.
