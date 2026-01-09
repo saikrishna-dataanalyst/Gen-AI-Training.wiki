@@ -30,45 +30,46 @@ Before getting into the main topic :
                      2nd one learn pattern and Deep layer learns meaning..
            
   **Correct Relationship of model**  :     
-                       AI
-                        └── Machine Learning (ML)
-                                └── Neural Networks (NN)
-                                          └── Deep Learning (DL)
+                   AI
+                    └── Machine Learning (ML)
+                             └── Neural Networks (NN)
+                                       └── Deep Learning (DL)
 
-        Neuron → NN → DL → ML (category) → AI (goal/system)
+     Neuron → NN → DL → ML (category) → AI (goal/system)
 
 ** 8/01/2026**
-     **Tokens and Transformations :**
+   **Tokens and Transformations :**
 
-           A token is a small, manageable unit of text that a machine can convert into numbers and process efficiently. 
-            and every LLM has different tokenized number rather then same also not exact number but example number than later processed and                   
-            get a result(prediction)..
+       A token is a small, manageable unit of text that a machine can convert into numbers and process efficiently. 
+        and every LLM has different tokenized number rather then same also not exact number but example number than later processed and                   
+        get a result(prediction)..
 
-            While Tranformation -- Changing something from one form into another so it becomes more useful.                                        
-            For instance: if we give a sentence to a model, -- " this is an apple "
+        While Tranformation -- Changing something from one form into another so it becomes more useful.                                        
+        For instance: if we give a sentence to a model, -- " this is an apple "
+           model can understand numbers only , so that sentence will be chunks down to small texts and then transforms to a meaningful
+           data by model using Transformations..
 
-               model can understand numbers only , so that sentence will be chunks down to small texts and then transforms to a meaningful                        
-               data by model using Transformations..
 
+    **Transformations do TWO things at the same time:**
+          They help generate human-like language
+           They create internal representations that have meaning to the model
+                 > The human-readable text is just the surface result.
+                 > The real intelligence lives inside the transformations.
 
-      **Transformations do TWO things at the same time:**
-            They help generate human-like language
-             They create internal representations that have meaning to the model
-                    > The human-readable text is just the surface result.
-                    > The real intelligence lives inside the transformations.
-
-       **Token limit:**
-            Every LLM has a fixed “max token limit”
-            This is called the context window size.
-                      If a model has 32k tokens:
-                           Prompt (input) = 20k tokens
-                           Answer (output) = 12k tokens
-                                  > Works
-                But:
-                  Prompt = 30k
-                  Output = 5k
-                Fails (exceeds limit)
-                            
+     **Token limit:**
+          Every LLM has a fixed “max token limit”
+           This is called the context window size.
+               If a model has 32k tokens
+                  Prompt (input) = 20k tokens
+                  Answer (output) = 12k tokens
+                             > Works
+           But:
+             Prompt = 30k
+             Output = 5k
+             Fails (exceeds limit)
+     
+     **Parallelism ** : 
+                              
 
 
 
